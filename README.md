@@ -41,7 +41,7 @@ I'm a data engineer and AI engineer. I build data pipelines and dashboards, I bu
 
 ## Tools I reach for
 
-- **Data:** Python, SQL (Postgres, SQL Server, MySQL), Airflow, Airbyte, Metabase, Power BI, Docker, AWS
+- **Data:** Python, SQL (Postgres, SQL Server, MySQL), ClickHouse, Amazon Redshift, Microsoft Fabric, Airflow, Airbyte, PeerDB, Metabase, Power BI, Docker, AWS
 - **AI:** LLM tool calling, vision and speech models, multi-provider failover, prompt safety
 - **Product:** TypeScript, React, Next.js, React Native (Expo), FastAPI, Supabase
 - **Shipping:** Vercel, Railway, GitHub Actions, Resend, web and mobile push
