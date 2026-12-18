@@ -1,10 +1,16 @@
-# Hi, I'm Oduro Philip
+<img src="assets/banner.png" alt="Oduro Philip. Data engineer and AI engineer in Accra, Ghana. Sources, pipelines, AI, products." width="100%">
 
-Data engineer and AI engineer in Accra. I build data pipelines (ELT) and dashboards, I build AI that does real work inside products, and I ship whole products on my own: the backend, the web app, the mobile app, the AI and the launch.
+I'm a data engineer and AI engineer. I build data pipelines and dashboards, I build AI that does real work inside products, and I ship whole products on my own: the backend, the web app, the mobile app, the AI and the launch.
 
-## Wealthpadi
+## What I've built
 
-**[wealthpadi.com](https://www.wealthpadi.com)** is a free personal finance app used around the world. I designed, built and run all of it.
+<a href="https://www.wealthpadi.com"><img src="assets/wealthpadi.png" alt="Wealthpadi, a free AI money app" width="100%"></a>
+
+<a href="https://pathaxis.io"><img src="assets/pathaxis.png" alt="Pathaxis, courses in SQL, Python and AI with an AI tutor" width="49%"></a>
+<a href="https://tbgame.space"><img src="assets/tbgame.png" alt="TBGAME, football analysis and score predictions" width="49%"></a>
+
+<details>
+<summary><b>Inside Wealthpadi</b></summary>
 
 **The product**
 - Shows what is safe to spend today, anchored to your pay cycle rather than a rolling month, and works out when payday is from your own income
@@ -25,17 +31,7 @@ Data engineer and AI engineer in Accra. I build data pipelines (ELT) and dashboa
 - Private file storage with signed links, account deletion that really deletes, an admin dashboard for growth and feedback
 - Hundreds of tests guarding the money rules, the reports and the AI's behaviour
 
-**The launch**
-- Blog, newsletter, flyers and product films, the films cut in my own editor below
-
-## Also built and running
-
-- **[Pathaxis](https://pathaxis.io)**: a learning platform for getting into tech, with structured courses in SQL, Python, R, Excel, AI, analytics and product, practice you write in the browser, and an AI tutor that knows where you are in the course
-- **[TBGAME](https://tbgame.space)**: football analysis, score predictions, live scores and transfer news across Europe's top five leagues
-
-## FilmCraft and PhotoCraft
-
-**[FilmCraft](https://github.com/Odurophilip/filmcraft)** and **[PhotoCraft](https://github.com/Odurophilip/photocraft)** are an open-source video editor and photo editor written from scratch in Rust.
+</details>
 
 ## Data engineering
 
@@ -45,10 +41,10 @@ Data engineer and AI engineer in Accra. I build data pipelines (ELT) and dashboa
 
 ## Tools I reach for
 
-**Data:** Python, SQL (Postgres, SQL Server, MySQL), Airflow, Airbyte, Metabase, Power BI, Docker, AWS
-**Product:** TypeScript, React, Next.js, React Native (Expo), FastAPI, Supabase, Rust
-**AI:** LLM tool calling, vision and speech models, multi-provider failover, prompt safety
-**Shipping:** Vercel, Railway, GitHub Actions, Resend, web and mobile push
+- **Data:** Python, SQL (Postgres, SQL Server, MySQL), Airflow, Airbyte, Metabase, Power BI, Docker, AWS
+- **AI:** LLM tool calling, vision and speech models, multi-provider failover, prompt safety
+- **Product:** TypeScript, React, Next.js, React Native (Expo), FastAPI, Supabase
+- **Shipping:** Vercel, Railway, GitHub Actions, Resend, web and mobile push
 
 ## Say hello
 
