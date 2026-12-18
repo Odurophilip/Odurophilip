@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Oduro Philip. Data engineer and AI engineer in Accra, Ghana. Sources, pipelines, AI, products." width="100%">
+<img src="assets/banner.png?v=2" alt="Oduro Philip. Data engineer and AI engineer in Accra, Ghana. Sources, pipelines, AI, products." width="100%">
 
 I'm a data engineer and AI engineer. I build data pipelines and dashboards, I build AI that does real work inside products, and I ship whole products on my own: the backend, the web app, the mobile app, the AI and the launch.
 
